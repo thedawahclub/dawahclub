@@ -3,11 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>subpage 2-</title>
+    <title>Dawah Club </title>
     <link rel="stylesheet" href="styles.css">
+    
 </head>
+
 <body>
-    <div class="banner"><font color="red">Dawah</font> <font color="navy">Club</font><br><p class="underbanner">INVITE, DON'T FIGHT</p></div>
+    
+    <div class="banner">
+        
+        <button class="menu-btn" onclick="toggleSidebar()">
+            ☰ 
+        </button>
+        <font color="red">Dawah</font> <font color="navy">Club</font><br><p class="underbanner">INVITE, DON'T FIGHT</p><p class="smalltext">One Stop Website For Dawah And Daaee</p></div>
+    
+    <div id="sidebar-container"></div>
     <div id="navbar-placeholder"></div>
     <script>
         fetch("navbar.html")
@@ -16,11 +26,90 @@
                 document.getElementById("navbar-placeholder").innerHTML = data;
             });
     </script>
-    <div class="content">
-        Page
-    </div>
+   <!-- CHAPTER DIRECTORY HEADER -->
+<div class="hd1" style="text-align: center; margin-top: 25px; margin-bottom: 15px;">OUR DAWAH CLUB CHAPTERS</div>
+
+<div class="t1">
+    ### **First Chapter: 'Dawah Club-Masjid An-Noor'**
+    <br>**Address: 1300 Fairfield Ave, Bridgeport, CT 06605.
+    <br>*Tel: 203-726-9452 or 203-579-2211.
+    <br>*Email: <a class="link" href="mailto:thedawahclub@gmail.com">thedawahclub@gmail.com</a>
+    <br><br>
+
+    ### **Second Chapter: 'Dawah Club-Madina Institute & Masjid'**
+    <br>**Address: 3580 Sweetwater Rd, Duluth, GA 30096.
+    <br>*Tel: 404-409-4146 or 203-726-9452 or 678-871-6346.
+    <br>*Email: <a class="link" href="mailto:thedawahclub@gmail.com">thedawahclub@gmail.com</a>
+    <br><br>
+
+    ### **Third Chapter: 'The Dawah Club-Darus Salam Masjid'**
+    <br>**Address: 3122 Cruse Rd, Lawrenceville, GA 30044.
+    <br>*Tel: 678-663-0678 or 203-726-9452 or 770-921-6500.
+    <br>*Email: <a class="link" href="mailto:thedawahclub@gmail.com">thedawahclub@gmail.com</a>
+    <br><br>
+
+    ### **Fourth Chapter: 'Dawah Club-Masjid Hamza Alpharetta'**
+    <br>**Address: 665 Tidwell Rd, Alpharetta, GA 30004.
+    <br>*Tel: 770-558-3519 or 203-726-9452.
+    <br>*Email: <a class="link" href="mailto:thedawahclub@gmail.com">thedawahclub@gmail.com</a>
+    <br><br>
+
+    ### **Fifth Chapter: 'Dawah Club-Baitul Mukarram Masjid Danbury'**
+    <br>**Address: 339 Main St, Danbury, CT 06810.
+    <br>*Tel: 917-586-0699 or 203-726-9452 or 203-628-6803.
+    <br>*Email: <a class="link" href="mailto:thedawahclub@gmail.com">thedawahclub@gmail.com</a>
+    <br><br>
+
+    ### **Sixth Chapter: 'Dawah Club-Masjid Al-Islam'**
+    <br>**Address: 624 George St, New Haven, CT 06511.
+    <br>*Tel: 203-726-9452 or 203-777-8004.
+    <br>*Email: <a class="link" href="mailto:thedawahclub@gmail.com">thedawahclub@gmail.com</a>
+    <br><br>
+
+    ### **Seventh Chapter: 'Dawah Club-United Muslim Mosque'**
+    <br>**Address: 132 Prospect St, Waterbury, CT 06710.
+    <br>*Tel: 203-726-9452 or 203-756-6365.
+    <br>*Email: <a class="link" href="mailto:thedawahclub@gmail.com">thedawahclub@gmail.com</a>
+    <br><br>
+
+    ### **Eighth Chapter: 'Dawah Club-Muhammad Islamic Center of Hartford'**
+    <br>**Address: 115 Hungerford St, Hartford, CT 06106, USA.
+    <br>*Tel: 860-728-8646.
+    <br>*Email: <a class="link" href="mailto:thedawahclub@gmail.com">thedawahclub@gmail.com</a>
+    <br><br>
+
+    ### **Ninth Chapter: 'Dawah Club-Masjid al-Mustafa'**
+    <br>**Address: 20 Church St, East Hartford, CT 06108, USA.
+    <br>*Tel: 860-206-9940.
+    <br>*Email: <a class="link" href="mailto:thedawahclub@gmail.com">thedawahclub@gmail.com</a>
+    <br><br>
+
+    ### **Tenth Chapter: 'Dawah Club-Attaqwa Mosque'**
+    <br>**Address: 100 Arch St, New Britain, CT 06051.
+    <br>*Tel: 860-965-1707.
+    <br>*Email: <a class="link" href="mailto:thedawahclub@gmail.com">thedawahclub@gmail.com</a>
+
+    <br><br><br>
+</div>
+
+    <script>
+        function toggleSidebar() {
+            let sidebar = document.getElementById("sidebar");
+            sidebar.style.left = sidebar.style.left === "0px" ? "-250px" : "0px";
+        }
+
+        fetch("sidebar.html")
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById("sidebar-container").innerHTML = data;
+            });
+    </script>
+
+
 </body>
 <footer class="footer">
-    © 2025 websitename All rights reserved.
+  Contact Us Email: thedawahclub@gmail.com  ... Copyright © 2025 DawahClub.org, All rights reserved. ****<a href="index.html">HOME</a>****
 </footer>
 </html>
+
+
