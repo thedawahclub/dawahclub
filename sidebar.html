@@ -1,4 +1,5 @@
 <style>
+    /* Desktop styles (keeps your current scrolling sidebar behavior on computers) */
     .sidebar {
         max-height: 100vh;
         overflow-y: auto;
@@ -7,11 +8,22 @@
         -webkit-overflow-scrolling: touch;
     }
 
-    /* Optional: keep the close button visible while scrolling */
     .sidebar .close-btn {
         position: sticky;
         top: 0;
         z-index: 10;
+    }
+
+    /* Mobile styles: makes the sidebar move with the page content when scrolling */
+    @media only screen and (max-width: 768px) {
+        .sidebar {
+            position: absolute !important; /* Lets it scroll up/down with the page instead of staying fixed */
+            top: 0;
+            left: 0;
+            height: auto !important;
+            max-height: none !important; /* Removes the 100vh screen-height lock */
+            overflow-y: visible !important;
+        }
     }
 </style>
 
