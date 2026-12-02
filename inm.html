@@ -1108,24 +1108,4 @@
     </div> 
     
 
-    <script>
-        function toggleSidebar() {
-            let sidebar = document.getElementById("sidebar");
-            sidebar.style.left = sidebar.style.left === "0px" ? "-250px" : "0px";
-        }
-
-        fetch("sidebar.html")
-            .then(response => response.text())
-            .then(data => {
-                document.getElementById("sidebar-container").innerHTML = data;
-            });
-    </script>
-
-
-</body>
-<footer class="footer">
-  Contact Us Email: thedawahclub@gmail.com  ... Copyright © 2025 DawahClub.org, All rights reserved. ****<a href="index.html">HOME</a>****
-</footer>
-</html>
-
 
